@@ -1,53 +1,58 @@
-# ECO-SYS Service Mesh Control Plane
+<div align="center">
 
-> A local starter for Service Mesh Control Plane in infrastructure and service architecture.
+# eco-service-mesh-control-plane
 
-## What this repository is for
+**ECO-SYS | Service Mesh Control Plane Project**
 
-This repository is the ECO-SYS starting point for **Service Mesh Control Plane**. Its focus is modeling service boundaries and validating a local dependency graph. Use it to explore the problem area, add domain rules, and validate changes locally.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-service-mesh-control-plane/blob/main/LICENSE)
+[![Technology: Node.js](https://img.shields.io/badge/Technology-Node.js-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-service-mesh-control-plane)
 
-## What it can do today
+</div>
 
-The demo checks a sample graph for duplicate service names and missing dependencies. It does not deploy services or call cloud providers.
+---
 
-## What you will find
+## Overview
 
-- `src/core.js` — tested domain helpers for the service architecture demo.
-- `server.mjs` — a small Node.js HTTP server with a browser UI and JSON endpoints.
-- `public/` — the local interface and its styles.
-- `test/core.test.js` — unit and HTTP tests.
-- `docs/` — architecture and development notes.
-- `.github/workflows/ci.yml` — install, lint, build, and test checks.
+**eco-service-mesh-control-plane** is the ECO-SYS project for service-mesh coordination. It is maintained as
+an independent repository, with its own source, project identity, and release
+history. This README describes this repository specifically; it does not
+replace its project or claim features that are not implemented here.
 
-## What solution you get
+## Project layout
 
-A small, deterministic architecture check that catches incomplete service references before integration.
+- src/ - application or library source.
+- public/ - static assets, when used by this project.
+- .github/workflows/ - repository automation and CI.
+- LICENSE - the license terms applying to this repository.
 
-The local app exposes `GET /api/health` for readiness and `GET /api/demo` for the deterministic example. The browser button runs that same example.
+## Development
 
-## Run it
+The primary implementation technology is **Node.js**.
 
-Requirements: Node.js 22+ and npm 10+.
-
-```sh
+```powershell
 npm ci
 npm run dev
-```
-
-Open [http://127.0.0.1:4173](http://127.0.0.1:4173).
-
-Run the checks before changing or sharing the starter:
-
-```sh
-npm run lint
 npm run build
 npm test
 ```
 
-## Next steps
+Run the project-specific CI workflow before publishing changes. Add required
+credentials only through the host's secret manager; do not commit secrets.
 
-Document service contracts and add graph fixtures for cycles, optional dependencies, and version compatibility.
+## ECO-SYS integration
 
-## Scope
+This project is maintained as part of the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem).
 
-This is a functional starter, not a production-ready platform. It uses no external services, credentials, database, or hardware. Add integrations only with explicit configuration, tests, and operational documentation.
+## License
+
+This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-service-mesh-control-plane/blob/main/LICENSE).
+See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+for related projects and shared tooling.
+
+---
+
+<div align="center">
+
+[Repository](https://github.com/simoouahbiGHALINOA/eco-service-mesh-control-plane) | [README](https://github.com/simoouahbiGHALINOA/eco-service-mesh-control-plane#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-service-mesh-control-plane/blob/main/LICENSE)
+
+</div>
